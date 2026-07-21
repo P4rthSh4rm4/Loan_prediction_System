@@ -122,11 +122,12 @@ Enter the applicant's financial and personal details below to run the assessment
 
 developer_info = """
 ### About the Developer
-**Created by:** Chandan Saroj
+**Created by:** Parth Sharma
+**Roll No. :** 28240375
 
-* **LinkedIn:** [Connect with me](YOUR_LINKEDIN_URL_HERE)
-* **GitHub:** [Check out my projects](YOUR_GITHUB_URL_HERE)
-* **Instagram:** [Follow me](YOUR_INSTAGRAM_URL_HERE)
+* **LinkedIn:** [Connect with me](https://www.linkedin.com/in/parth-sharma-58552a353/)
+* **GitHub:** [Check out my projects](https://github.com/P4rthSh4rm4)
+* **Instagram:** [Follow me](https://www.instagram.com/_parthsharma_1101/)
 
 ---
 ### 🛠️ Tools & Technologies Used
